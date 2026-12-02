@@ -1,5 +1,5 @@
 // Service worker: guarda todo el catálogo para usarlo sin conexión.
-const VERSION = 'sencico-v4';
+const VERSION = 'sencico-v5';
 const ASSETS = [
   './', 'index.html', 'manifest.webmanifest',
   'vendor/three-r128.min.js', 'fonts/fonts.css',
