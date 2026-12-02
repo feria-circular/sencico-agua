@@ -40,7 +40,7 @@ Hay dos formas, y ninguna necesita internet después:
 ### Al cambiar el contenido
 1. Edita `index.html` (o las imágenes en `img/`).
 2. Regenera los archivos únicos: `python3 tools/build_offline.py`
-3. Sube la versión de caché en `sw.js` (por ejemplo `sencico-v3` → `sencico-v4`) para que los dispositivos instalados reciban la actualización.
+3. Sube la versión de caché en `sw.js` (por ejemplo `sencico-v4` → `sencico-v5`) para que los dispositivos instalados reciban la actualización.
 
 ## Estructura
 ```
@@ -60,3 +60,4 @@ Contenido basado en el catálogo oficial de SENCICO. Información oficial: https
 
 ## Historial de contenido
 - **2 dic 2026** — Actualizado a la última versión del folleto: «programas de estudio» en lugar de «carreras», modalidad presencial, Admisión 2027-I, nueva descripción de Redes, títulos profesionales y redes sociales @sencicoperu.
+- **2 dic 2026** — Se eliminó «virtual» del texto de metodología (web y págs. 6 y 11 del libro) y se corrigió el título: «Título de profesional técnico en Producción de Agua Potable y Tratamiento de Aguas Residuales a nombre de la Nación».
