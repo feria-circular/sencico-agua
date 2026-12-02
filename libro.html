@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Libro SENCICO · Agua y saneamiento</title>
-<meta name="description" content="Hojea el catálogo de carreras técnicas de SENCICO en agua potable y saneamiento como un libro interactivo.">
+<meta name="description" content="Hojea el catálogo de programas de estudio profesionales técnicos de SENCICO en agua potable y saneamiento como un libro interactivo.">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#14275c">
@@ -44,7 +44,7 @@ button{cursor:pointer}
 .blank-in{display:grid;place-items:center;gap:14px;text-align:center;padding:20px;height:100%}
 .blank-in img{width:44%;height:auto;object-fit:contain;background:#fff;border-radius:10px;padding:8px 12px}
 .blank-in p{margin:0;font-size:clamp(10px,1.4vw,15px);font-weight:600;color:#cfdaf5}
-.lk{position:absolute;left:14%;width:66%;height:7.5%;border-radius:10px;z-index:3}
+.lk{position:absolute;left:14%;width:66%;height:8%;border-radius:10px;z-index:3}
 .lk:hover{background:rgba(255,255,255,.12);outline:2px solid rgba(255,255,255,.55)}
 /* loader */
 .load{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:14px;font-weight:700;transition:opacity .4s}
@@ -82,8 +82,8 @@ button{cursor:pointer}
 <body>
 <header class="top">
  <a class="back" href="./" aria-label="Volver al catálogo interactivo"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5M11 6l-6 6 6 6"/></svg>Catálogo 3D</a>
- <h1>Carreras profesionales técnicas · Sector agua potable y saneamiento</h1>
- <a class="wa" href="https://api.whatsapp.com/send/?phone=51980120472&text&type=phone_number&app_absent=0" rel="noopener" aria-label="Escribir por WhatsApp al +51 980 120 472"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg><span>WhatsApp</span></a>
+ <h1>Programas de estudio profesionales técnicos · Sector agua potable y saneamiento</h1>
+ <a class="wa" href="https://wa.me/51980120472?text=Vengo%20desde%20la%20Web%20de%20SENCICO%20y%20quiero%20mas%20informaci%C3%B3n" rel="noopener" aria-label="Escribir por WhatsApp al +51 980 120 472"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg><span>WhatsApp</span></a>
 </header>
 
 <main class="stage" id="stage">
@@ -120,12 +120,12 @@ const SEQ=[1,2,3,4,5,6,7,8,9,10,11,12,'blank',13];
 const SRC=n=>`libro/p-${pad(n)}.jpg`, TH=n=>`libro/t-${pad(n)}.jpg`;
 const N=SEQ.length;
 // Enlaces activos sobre la contraportada (porcentajes de la página)
-const LINKS=[[26.5,'https://www.tiktok.com/@sencico.escuela','TikTok'],[36,'https://www.instagram.com/sencico.escuela/','Instagram'],[45.5,'https://api.whatsapp.com/send/?phone=51980120472&text&type=phone_number&app_absent=0','WhatsApp +51 980 120 472'],[54.8,'https://www.facebook.com/people/Sencicoescuela/61595833090329/','Facebook'],[64.3,'https://escuela.sencico.gob.pe/','Web escuela.sencico.gob.pe']];
+const LINKS=[[24.5,'https://www.tiktok.com/@sencicoperu','TikTok @sencicoperu'],[34,'https://www.instagram.com/sencicoperu/','Instagram @sencicoperu'],[43.5,'https://wa.me/51980120472?text=Vengo%20desde%20la%20Web%20de%20SENCICO%20y%20quiero%20mas%20informaci%C3%B3n','WhatsApp +51 980 120 472'],[53,'https://www.facebook.com/sencicoperu','Facebook @sencico'],[62.5,'https://escuela.sencico.gob.pe/','Web escuela.sencico.gob.pe']];
 
 const book=$('#book');
 book.innerHTML=SEQ.map((n,i)=>{
  const hard=(i===0||i===N-1)?' data-density="hard"':'';
- if(n==='blank')return `<div class="page blank"${hard}><div class="blank-in"><img src="img/logo-sencico.png" alt="SENCICO"><p>Inicio marzo 2027</p></div><div class="shade"></div></div>`;
+ if(n==='blank')return `<div class="page blank"${hard}><div class="blank-in"><img src="img/logo-sencico.png" alt="SENCICO"><p>Admisión 2027-I · Marzo</p></div><div class="shade"></div></div>`;
  const lk=n===13?LINKS.map(l=>`<a class="lk" style="top:${l[0]}%" href="${l[1]}" rel="noopener" aria-label="${l[2]}"></a>`).join(''):'';
  return `<div class="page"${hard}><img src="${SRC(n)}" alt="Página ${n} del catálogo SENCICO" draggable="false">${lk}<div class="shade"></div></div>`}).join('');
 

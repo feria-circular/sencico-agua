@@ -1,21 +1,23 @@
 # Catálogo interactivo SENCICO · Sector agua potable y saneamiento
 
-Versión web interactiva (3D) del catálogo de carreras profesionales técnicas de SENCICO con enfoque dual:
+Versión web interactiva (3D) y libro hojeable del catálogo de **programas de estudio profesionales técnicos** de SENCICO con enfoque dual:
 
-- **Redes de Agua Potable y Aguas Residuales**: 3 años, semipresencial, 3 360 horas, 136 créditos.
-- **Producción de Agua Potable y Tratamiento de Aguas Residuales**: 3 años, semipresencial, 3 184 horas, 129 créditos.
+- **Redes de Agua Potable y Aguas Residuales**: 3 años, presencial, 3 360 horas, 136 créditos.
+- **Producción de Agua Potable y Tratamiento de Aguas Residuales**: 3 años, presencial, 3 184 horas, 129 créditos.
 
-Inicio: marzo 2027.
+Admisión 2027-I (marzo).
+
+**En línea:** https://feria-circular.github.io/sencico-agua/ · libro: https://feria-circular.github.io/sencico-agua/libro.html
 
 ## Qué incluye
 - Maqueta 3D (Three.js) del ciclo urbano del agua, con puntos interactivos que llevan a cada carrera.
-- Ficha por carrera: módulos en tarjetas giratorias, malla curricular en carrusel 3D, formación dual, inversión y empleabilidad.
+- Ficha por programa: módulos en tarjetas giratorias, malla curricular en carrusel 3D, formación dual, inversión y empleabilidad.
 - Diseño responsive (laptop y celular), modo claro/oscuro, movimiento reducido respetado.
 
 ## Publicación
 Sitio estático, sin compilación. Se publica con **GitHub Pages** (Settings → Pages → Deploy from a branch → `main` / root).
 
-Enlaces directos a cada carrera: `#redes` y `#produccion`.
+Enlaces directos a cada programa: `#redes` y `#produccion`.
 
 ## Libro interactivo
 `libro.html` muestra las 13 páginas reales del folleto como un libro que se hojea, con efecto de paso de página (StPageFlip, MIT). Incluye:
@@ -38,7 +40,7 @@ Hay dos formas, y ninguna necesita internet después:
 ### Al cambiar el contenido
 1. Edita `index.html` (o las imágenes en `img/`).
 2. Regenera los archivos únicos: `python3 tools/build_offline.py`
-3. Sube la versión de caché en `sw.js` (por ejemplo `sencico-v2` → `sencico-v3`) para que los dispositivos instalados reciban la actualización.
+3. Sube la versión de caché en `sw.js` (por ejemplo `sencico-v3` → `sencico-v4`) para que los dispositivos instalados reciban la actualización.
 
 ## Estructura
 ```
@@ -55,3 +57,6 @@ tools/build_offline.py         genera los archivos únicos
 ```
 
 Contenido basado en el catálogo oficial de SENCICO. Información oficial: https://escuela.sencico.gob.pe/
+
+## Historial de contenido
+- **2 dic 2026** — Actualizado a la última versión del folleto: «programas de estudio» en lugar de «carreras», modalidad presencial, Admisión 2027-I, nueva descripción de Redes, títulos profesionales y redes sociales @sencicoperu.

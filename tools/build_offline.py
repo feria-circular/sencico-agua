@@ -49,7 +49,7 @@ lib = lib.replace("const SRC=n=>`libro/p-${pad(n)}.jpg`, TH=n=>`libro/t-${pad(n)
 assert 'const IMG=' in lib, 'no se encontró SRC/TH en libro.html'
 pfjs = (root / 'vendor/page-flip-2.0.7.js').read_text(encoding='utf-8').replace('</script', '<\\/script')
 lib = lib.replace('<script src="vendor/page-flip-2.0.7.js"></script>', f'<script>{pfjs}</script>')
-lib = lib.replace('href="./" aria-label="Volver al catálogo interactivo"', 'href="https://cesardavila06-hash.github.io/catalogo-sencico/" aria-label="Abrir el catálogo interactivo en línea"')
+lib = lib.replace('href="./" aria-label="Volver al catálogo interactivo"', 'href="https://feria-circular.github.io/sencico-agua/" aria-label="Abrir el catálogo interactivo en línea"')
 lib = lib.replace('<html lang="es">', '<html lang="es" data-single="1">', 1)
 out2 = root / 'libro-sencico-offline.html'
 out2.write_text(lib, encoding='utf-8')
